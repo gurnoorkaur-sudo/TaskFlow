@@ -105,14 +105,11 @@ def main() -> None:
     b.bullets(
         [
             "Name: TaskFlow",
-            f"Student: {NAME}",
-            f"Roll no: {ROLL_NO}",
-            f"Course: {COURSE}",
-            f"Semester: {SEMESTER}",
-            "Type: BCA Semester 1 Python capstone",
             "Storage: JSON file, with CSV export",
             "Analysis: Pandas metrics",
             "Charts: generated PNGs",
+            "Tests: 115 pytest cases passing",
+            "Built with Python, Pandas, Matplotlib, Streamlit",
         ]
     )
 
