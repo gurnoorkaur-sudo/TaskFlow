@@ -1,0 +1,1084 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-02",
+  "task_count": 60,
+  "tasks": [
+    {
+      "id": "T-0001",
+      "title": "Finish DBMS normalization assignment",
+      "description": "Work block for finish dbms normalization assignment.",
+      "category": "Study",
+      "priority": "Medium",
+      "status": "Cancelled",
+      "created_at": "2026-10-12",
+      "due_date": "2026-10-21",
+      "completed_at": null,
+      "estimated_minutes": 90,
+      "actual_minutes": 0,
+      "tags": [
+        "deadline",
+        "college"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0002",
+      "title": "Revise Python decorators and generators",
+      "description": "Work block for revise python decorators and generators.",
+      "category": "Study",
+      "priority": "High",
+      "status": "Completed",
+      "created_at": "2026-10-27",
+      "due_date": "2026-11-05",
+      "completed_at": "2026-10-27",
+      "estimated_minutes": 60,
+      "actual_minutes": 62,
+      "tags": [
+        "python",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0003",
+      "title": "Complete statistics problem set 4",
+      "description": "Work block for complete statistics problem set 4.",
+      "category": "Study",
+      "priority": "High",
+      "status": "Completed",
+      "created_at": "2026-10-01",
+      "due_date": "2026-10-07",
+      "completed_at": "2026-10-06",
+      "estimated_minutes": 75,
+      "actual_minutes": 112,
+      "tags": [
+        "maths",
+        "deadline"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0004",
+      "title": "Read Operating Systems chapter 6",
+      "description": "Work block for read operating systems chapter 6.",
+      "category": "Study",
+      "priority": "Low",
+      "status": "Cancelled",
+      "created_at": "2026-11-14",
+      "due_date": "2026-12-02",
+      "completed_at": null,
+      "estimated_minutes": 50,
+      "actual_minutes": 0,
+      "tags": [
+        "reading",
+        "college"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0005",
+      "title": "Prepare data structures viva notes",
+      "description": "Work block for prepare data structures viva notes.",
+      "category": "Study",
+      "priority": "Medium",
+      "status": "In Progress",
+      "created_at": "2026-10-19",
+      "due_date": "2026-11-21",
+      "completed_at": null,
+      "estimated_minutes": 80,
+      "actual_minutes": 0,
+      "tags": [
+        "exam",
+        "notes"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0006",
+      "title": "Submit machine learning lab report",
+      "description": "Work block for submit machine learning lab report.",
+      "category": "Study",
+      "priority": "Low",
+      "status": "Cancelled",
+      "created_at": "2026-10-03",
+      "due_date": "2026-10-11",
+      "completed_at": null,
+      "estimated_minutes": 120,
+      "actual_minutes": 0,
+      "tags": [
+        "deadline",
+        "ml"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0007",
+      "title": "Practice SQL joins on sample database",
+      "description": "Work block for practice sql joins on sample database.",
+      "category": "Study",
+      "priority": "Critical",
+      "status": "In Progress",
+      "created_at": "2026-10-09",
+      "due_date": "2026-11-25",
+      "completed_at": null,
+      "estimated_minutes": 45,
+      "actual_minutes": 0,
+      "tags": [
+        "sql",
+        "practice"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0008",
+      "title": "Review discrete mathematics proofs",
+      "description": "Work block for review discrete mathematics proofs.",
+      "category": "Study",
+      "priority": "Medium",
+      "status": "Cancelled",
+      "created_at": "2026-10-03",
+      "due_date": "2026-10-10",
+      "completed_at": null,
+      "estimated_minutes": 55,
+      "actual_minutes": 0,
+      "tags": [
+        "maths",
+        "revision"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0009",
+      "title": "Build capstone project outline",
+      "description": "Work block for build capstone project outline.",
+      "category": "Study",
+      "priority": "Critical",
+      "status": "Completed",
+      "created_at": "2026-10-08",
+      "due_date": "2026-10-15",
+      "completed_at": "2026-10-14",
+      "estimated_minutes": 70,
+      "actual_minutes": 90,
+      "tags": [
+        "capstone",
+        "planning"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0010",
+      "title": "Watch linear algebra lecture recording",
+      "description": "Work block for watch linear algebra lecture recording.",
+      "category": "Study",
+      "priority": "High",
+      "status": "Cancelled",
+      "created_at": "2026-09-25",
+      "due_date": "2026-10-05",
+      "completed_at": null,
+      "estimated_minutes": 40,
+      "actual_minutes": 0,
+      "tags": [
+        "lecture",
+        "maths"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0011",
+      "title": "Create flashcards for computer networks",
+      "description": "Work block for create flashcards for computer networks.",
+      "category": "Study",
+      "priority": "High",
+      "status": "Completed",
+      "created_at": "2026-10-27",
+      "due_date": "2026-10-31",
+      "completed_at": "2026-10-27",
+      "estimated_minutes": 35,
+      "actual_minutes": 39,
+      "tags": [
+        "revision",
+        "notes"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0012",
+      "title": "Solve previous-year Java paper",
+      "description": "Work block for solve previous-year java paper.",
+      "category": "Study",
+      "priority": "High",
+      "status": "Completed",
+      "created_at": "2026-11-09",
+      "due_date": "2026-11-11",
+      "completed_at": "2026-11-10",
+      "estimated_minutes": 90,
+      "actual_minutes": 93,
+      "tags": [
+        "exam",
+        "java"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0013",
+      "title": "Update internship portfolio",
+      "description": "Work block for update internship portfolio.",
+      "category": "Study",
+      "priority": "High",
+      "status": "Completed",
+      "created_at": "2026-10-06",
+      "due_date": "2026-10-12",
+      "completed_at": "2026-10-07",
+      "estimated_minutes": 60,
+      "actual_minutes": 39,
+      "tags": [
+        "career",
+        "writing"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0014",
+      "title": "Debug the productivity capstone CLI",
+      "description": "Work block for debug the productivity capstone cli.",
+      "category": "Study",
+      "priority": "Medium",
+      "status": "Pending",
+      "created_at": "2026-10-26",
+      "due_date": "2026-11-22",
+      "completed_at": null,
+      "estimated_minutes": 100,
+      "actual_minutes": 0,
+      "tags": [
+        "capstone",
+        "python"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0015",
+      "title": "Write unit tests for the task manager",
+      "description": "Work block for write unit tests for the task manager.",
+      "category": "Study",
+      "priority": "High",
+      "status": "Completed",
+      "created_at": "2026-10-26",
+      "due_date": "2026-10-28",
+      "completed_at": "2026-10-28",
+      "estimated_minutes": 85,
+      "actual_minutes": 113,
+      "tags": [
+        "testing",
+        "python"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0016",
+      "title": "Practise pandas groupby exercises",
+      "description": "Work block for practise pandas groupby exercises.",
+      "category": "Study",
+      "priority": "Medium",
+      "status": "Completed",
+      "created_at": "2026-11-20",
+      "due_date": "2026-12-03",
+      "completed_at": "2026-12-02",
+      "estimated_minutes": 50,
+      "actual_minutes": 49,
+      "tags": [
+        "pandas",
+        "practice"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0017",
+      "title": "Summarise research paper on productivity",
+      "description": "Work block for summarise research paper on productivity.",
+      "category": "Study",
+      "priority": "Medium",
+      "status": "Completed",
+      "created_at": "2026-10-06",
+      "due_date": "2026-10-11",
+      "completed_at": "2026-10-06",
+      "estimated_minutes": 45,
+      "actual_minutes": 69,
+      "tags": [
+        "reading",
+        "research"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0018",
+      "title": "Attend Python workshop",
+      "description": "Work block for attend python workshop.",
+      "category": "Study",
+      "priority": "Medium",
+      "status": "Completed",
+      "created_at": "2026-11-08",
+      "due_date": "2026-11-10",
+      "completed_at": "2026-11-08",
+      "estimated_minutes": 120,
+      "actual_minutes": 149,
+      "tags": [
+        "workshop",
+        "python"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0019",
+      "title": "Draft weekly project status email",
+      "description": "Work block for draft weekly project status email.",
+      "category": "Work",
+      "priority": "Low",
+      "status": "Cancelled",
+      "created_at": "2026-10-07",
+      "due_date": "2026-10-11",
+      "completed_at": null,
+      "estimated_minutes": 20,
+      "actual_minutes": 0,
+      "tags": [
+        "email",
+        "weekly"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0020",
+      "title": "Prepare slides for client review",
+      "description": "Work block for prepare slides for client review.",
+      "category": "Work",
+      "priority": "Medium",
+      "status": "Completed",
+      "created_at": "2026-09-24",
+      "due_date": "2026-09-28",
+      "completed_at": "2026-09-26",
+      "estimated_minutes": 90,
+      "actual_minutes": 80,
+      "tags": [
+        "slides",
+        "client"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0021",
+      "title": "Update sprint board and estimates",
+      "description": "Work block for update sprint board and estimates.",
+      "category": "Work",
+      "priority": "Critical",
+      "status": "Pending",
+      "created_at": "2026-11-18",
+      "due_date": "2026-12-14",
+      "completed_at": null,
+      "estimated_minutes": 30,
+      "actual_minutes": 0,
+      "tags": [
+        "planning",
+        "agile"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0022",
+      "title": "Attend product sync meeting",
+      "description": "Work block for attend product sync meeting.",
+      "category": "Work",
+      "priority": "Medium",
+      "status": "Completed",
+      "created_at": "2026-11-14",
+      "due_date": "2026-11-21",
+      "completed_at": "2026-11-15",
+      "estimated_minutes": 45,
+      "actual_minutes": 44,
+      "tags": [
+        "meeting",
+        "team"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0023",
+      "title": "Review pull request for login module",
+      "description": "Work block for review pull request for login module.",
+      "category": "Work",
+      "priority": "Critical",
+      "status": "Completed",
+      "created_at": "2026-09-29",
+      "due_date": "2026-10-06",
+      "completed_at": "2026-10-07",
+      "estimated_minutes": 40,
+      "actual_minutes": 42,
+      "tags": [
+        "review",
+        "code"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0024",
+      "title": "Fix responsive layout bug on dashboard",
+      "description": "Work block for fix responsive layout bug on dashboard.",
+      "category": "Work",
+      "priority": "Medium",
+      "status": "In Progress",
+      "created_at": "2026-09-30",
+      "due_date": "2026-12-10",
+      "completed_at": null,
+      "estimated_minutes": 75,
+      "actual_minutes": 0,
+      "tags": [
+        "bug",
+        "frontend"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0025",
+      "title": "Write documentation for API endpoints",
+      "description": "Work block for write documentation for api endpoints.",
+      "category": "Work",
+      "priority": "Low",
+      "status": "Completed",
+      "created_at": "2026-09-26",
+      "due_date": "2026-10-11",
+      "completed_at": "2026-10-12",
+      "estimated_minutes": 60,
+      "actual_minutes": 83,
+      "tags": [
+        "docs",
+        "api"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0026",
+      "title": "Plan next sprint backlog",
+      "description": "Work block for plan next sprint backlog.",
+      "category": "Work",
+      "priority": "High",
+      "status": "Completed",
+      "created_at": "2026-10-13",
+      "due_date": "2026-10-18",
+      "completed_at": "2026-10-17",
+      "estimated_minutes": 50,
+      "actual_minutes": 45,
+      "tags": [
+        "planning",
+        "agile"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0027",
+      "title": "Respond to recruiter follow-up email",
+      "description": "Work block for respond to recruiter follow-up email.",
+      "category": "Work",
+      "priority": "High",
+      "status": "Completed",
+      "created_at": "2026-11-02",
+      "due_date": "2026-11-15",
+      "completed_at": "2026-11-07",
+      "estimated_minutes": 15,
+      "actual_minutes": 15,
+      "tags": [
+        "email",
+        "career"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0028",
+      "title": "Record demo video for capstone",
+      "description": "Work block for record demo video for capstone.",
+      "category": "Work",
+      "priority": "High",
+      "status": "Completed",
+      "created_at": "2026-11-15",
+      "due_date": "2026-11-26",
+      "completed_at": "2026-11-25",
+      "estimated_minutes": 60,
+      "actual_minutes": 44,
+      "tags": [
+        "capstone",
+        "demo"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0029",
+      "title": "Update resume with new projects",
+      "description": "Work block for update resume with new projects.",
+      "category": "Work",
+      "priority": "Medium",
+      "status": "Pending",
+      "created_at": "2026-11-26",
+      "due_date": "2026-11-26",
+      "completed_at": null,
+      "estimated_minutes": 45,
+      "actual_minutes": 0,
+      "tags": [
+        "career",
+        "writing"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0030",
+      "title": "Book dentist appointment",
+      "description": "Work block for book dentist appointment.",
+      "category": "Personal",
+      "priority": "Low",
+      "status": "Completed",
+      "created_at": "2026-10-20",
+      "due_date": "2026-11-04",
+      "completed_at": "2026-11-03",
+      "estimated_minutes": 10,
+      "actual_minutes": 8,
+      "tags": [
+        "health",
+        "errand"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0031",
+      "title": "Call parents and catch up",
+      "description": "Work block for call parents and catch up.",
+      "category": "Personal",
+      "priority": "Medium",
+      "status": "Pending",
+      "created_at": "2026-11-25",
+      "due_date": "2026-12-03",
+      "completed_at": null,
+      "estimated_minutes": 30,
+      "actual_minutes": 0,
+      "tags": [
+        "family"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0032",
+      "title": "Plan weekend trip itinerary",
+      "description": "Work block for plan weekend trip itinerary.",
+      "category": "Personal",
+      "priority": "High",
+      "status": "Completed",
+      "created_at": "2026-09-24",
+      "due_date": "2026-09-29",
+      "completed_at": "2026-09-27",
+      "estimated_minutes": 40,
+      "actual_minutes": 35,
+      "tags": [
+        "travel",
+        "planning"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0033",
+      "title": "Organize photo backups",
+      "description": "Work block for organize photo backups.",
+      "category": "Personal",
+      "priority": "High",
+      "status": "Completed",
+      "created_at": "2026-11-04",
+      "due_date": "2026-11-15",
+      "completed_at": "2026-11-06",
+      "estimated_minutes": 45,
+      "actual_minutes": 62,
+      "tags": [
+        "digital",
+        "organise"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0034",
+      "title": "Renew library membership",
+      "description": "Work block for renew library membership.",
+      "category": "Personal",
+      "priority": "Low",
+      "status": "Completed",
+      "created_at": "2026-11-02",
+      "due_date": "2026-11-12",
+      "completed_at": "2026-11-13",
+      "estimated_minutes": 15,
+      "actual_minutes": 23,
+      "tags": [
+        "errand"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0035",
+      "title": "Write journal reflection for the week",
+      "description": "Work block for write journal reflection for the week.",
+      "category": "Personal",
+      "priority": "Critical",
+      "status": "Completed",
+      "created_at": "2026-11-14",
+      "due_date": "2026-11-29",
+      "completed_at": "2026-11-19",
+      "estimated_minutes": 25,
+      "actual_minutes": 21,
+      "tags": [
+        "reflection",
+        "journal"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0036",
+      "title": "Buy birthday gift for friend",
+      "description": "Work block for buy birthday gift for friend.",
+      "category": "Personal",
+      "priority": "Medium",
+      "status": "Completed",
+      "created_at": "2026-10-23",
+      "due_date": "2026-10-26",
+      "completed_at": "2026-10-26",
+      "estimated_minutes": 40,
+      "actual_minutes": 27,
+      "tags": [
+        "shopping",
+        "friend"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0037",
+      "title": "Sort old clothes for donation",
+      "description": "Work block for sort old clothes for donation.",
+      "category": "Personal",
+      "priority": "Low",
+      "status": "In Progress",
+      "created_at": "2026-11-25",
+      "due_date": "2026-12-02",
+      "completed_at": null,
+      "estimated_minutes": 50,
+      "actual_minutes": 0,
+      "tags": [
+        "declutter"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0038",
+      "title": "Renew gym membership",
+      "description": "Work block for renew gym membership.",
+      "category": "Personal",
+      "priority": "Medium",
+      "status": "In Progress",
+      "created_at": "2026-11-22",
+      "due_date": "2026-12-06",
+      "completed_at": null,
+      "estimated_minutes": 15,
+      "actual_minutes": 0,
+      "tags": [
+        "fitness",
+        "errand"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0039",
+      "title": "Clean email inbox",
+      "description": "Work block for clean email inbox.",
+      "category": "Personal",
+      "priority": "Low",
+      "status": "Pending",
+      "created_at": "2026-11-18",
+      "due_date": "2026-11-29",
+      "completed_at": null,
+      "estimated_minutes": 35,
+      "actual_minutes": 0,
+      "tags": [
+        "digital",
+        "declutter"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0040",
+      "title": "Buy stationery for exams",
+      "description": "Work block for buy stationery for exams.",
+      "category": "Personal",
+      "priority": "Medium",
+      "status": "Cancelled",
+      "created_at": "2026-10-06",
+      "due_date": "2026-10-24",
+      "completed_at": null,
+      "estimated_minutes": 25,
+      "actual_minutes": 0,
+      "tags": [
+        "shopping",
+        "college"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0041",
+      "title": "Morning run - 5 km",
+      "description": "Work block for morning run - 5 km.",
+      "category": "Health",
+      "priority": "Medium",
+      "status": "Completed",
+      "created_at": "2026-11-26",
+      "due_date": "2026-12-09",
+      "completed_at": "2026-12-02",
+      "estimated_minutes": 35,
+      "actual_minutes": 44,
+      "tags": [
+        "fitness",
+        "cardio"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0042",
+      "title": "Gym strength session",
+      "description": "Work block for gym strength session.",
+      "category": "Health",
+      "priority": "Medium",
+      "status": "Pending",
+      "created_at": "2026-11-20",
+      "due_date": "2026-12-12",
+      "completed_at": null,
+      "estimated_minutes": 60,
+      "actual_minutes": 0,
+      "tags": [
+        "fitness",
+        "strength"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0043",
+      "title": "Meal prep for three days",
+      "description": "Work block for meal prep for three days.",
+      "category": "Health",
+      "priority": "Medium",
+      "status": "Completed",
+      "created_at": "2026-09-26",
+      "due_date": "2026-10-11",
+      "completed_at": "2026-10-04",
+      "estimated_minutes": 75,
+      "actual_minutes": 55,
+      "tags": [
+        "nutrition",
+        "cooking"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0044",
+      "title": "Evening yoga and stretching",
+      "description": "Work block for evening yoga and stretching.",
+      "category": "Health",
+      "priority": "Medium",
+      "status": "Pending",
+      "created_at": "2026-09-24",
+      "due_date": "2026-11-24",
+      "completed_at": null,
+      "estimated_minutes": 30,
+      "actual_minutes": 0,
+      "tags": [
+        "fitness",
+        "recovery"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0045",
+      "title": "Track water intake for the day",
+      "description": "Work block for track water intake for the day.",
+      "category": "Health",
+      "priority": "High",
+      "status": "Completed",
+      "created_at": "2026-10-25",
+      "due_date": "2026-11-07",
+      "completed_at": "2026-11-06",
+      "estimated_minutes": 5,
+      "actual_minutes": 6,
+      "tags": [
+        "habit",
+        "nutrition"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0046",
+      "title": "Doctor check-up",
+      "description": "Work block for doctor check-up.",
+      "category": "Health",
+      "priority": "Critical",
+      "status": "Completed",
+      "created_at": "2026-09-25",
+      "due_date": "2026-10-08",
+      "completed_at": "2026-10-08",
+      "estimated_minutes": 60,
+      "actual_minutes": 78,
+      "tags": [
+        "appointment",
+        "health"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0047",
+      "title": "Sleep before 11 pm for three nights",
+      "description": "Work block for sleep before 11 pm for three nights.",
+      "category": "Health",
+      "priority": "High",
+      "status": "Completed",
+      "created_at": "2026-11-24",
+      "due_date": "2026-12-02",
+      "completed_at": "2026-12-02",
+      "estimated_minutes": 0,
+      "actual_minutes": 5,
+      "tags": [
+        "habit",
+        "sleep"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0048",
+      "title": "Pay electricity bill",
+      "description": "Work block for pay electricity bill.",
+      "category": "Finance",
+      "priority": "High",
+      "status": "Completed",
+      "created_at": "2026-10-31",
+      "due_date": "2026-11-03",
+      "completed_at": "2026-11-07",
+      "estimated_minutes": 10,
+      "actual_minutes": 10,
+      "tags": [
+        "bill",
+        "deadline"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0049",
+      "title": "Review monthly budget",
+      "description": "Work block for review monthly budget.",
+      "category": "Finance",
+      "priority": "High",
+      "status": "Cancelled",
+      "created_at": "2026-09-30",
+      "due_date": "2026-10-17",
+      "completed_at": null,
+      "estimated_minutes": 40,
+      "actual_minutes": 0,
+      "tags": [
+        "budget",
+        "planning"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0050",
+      "title": "Transfer savings to recurring deposit",
+      "description": "Work block for transfer savings to recurring deposit.",
+      "category": "Finance",
+      "priority": "Medium",
+      "status": "Cancelled",
+      "created_at": "2026-09-23",
+      "due_date": "2026-10-11",
+      "completed_at": null,
+      "estimated_minutes": 15,
+      "actual_minutes": 0,
+      "tags": [
+        "savings",
+        "banking"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0051",
+      "title": "Compare student credit card offers",
+      "description": "Work block for compare student credit card offers.",
+      "category": "Finance",
+      "priority": "Medium",
+      "status": "Cancelled",
+      "created_at": "2026-11-02",
+      "due_date": "2026-11-07",
+      "completed_at": null,
+      "estimated_minutes": 35,
+      "actual_minutes": 0,
+      "tags": [
+        "research",
+        "banking"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0052",
+      "title": "File reimbursement claim",
+      "description": "Work block for file reimbursement claim.",
+      "category": "Finance",
+      "priority": "Critical",
+      "status": "Completed",
+      "created_at": "2026-11-15",
+      "due_date": "2026-11-28",
+      "completed_at": "2026-11-20",
+      "estimated_minutes": 25,
+      "actual_minutes": 18,
+      "tags": [
+        "claim",
+        "deadline"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0053",
+      "title": "Track daily expenses",
+      "description": "Work block for track daily expenses.",
+      "category": "Finance",
+      "priority": "Low",
+      "status": "Completed",
+      "created_at": "2026-11-14",
+      "due_date": "2026-11-20",
+      "completed_at": "2026-11-19",
+      "estimated_minutes": 10,
+      "actual_minutes": 10,
+      "tags": [
+        "habit",
+        "budget"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0054",
+      "title": "Deep clean study desk",
+      "description": "Work block for deep clean study desk.",
+      "category": "Chores",
+      "priority": "Low",
+      "status": "Completed",
+      "created_at": "2026-11-27",
+      "due_date": "2026-12-10",
+      "completed_at": "2026-12-02",
+      "estimated_minutes": 45,
+      "actual_minutes": 30,
+      "tags": [
+        "cleaning",
+        "desk"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0055",
+      "title": "Laundry and fold clothes",
+      "description": "Work block for laundry and fold clothes.",
+      "category": "Chores",
+      "priority": "Medium",
+      "status": "Completed",
+      "created_at": "2026-10-20",
+      "due_date": "2026-10-23",
+      "completed_at": "2026-10-25",
+      "estimated_minutes": 50,
+      "actual_minutes": 34,
+      "tags": [
+        "laundry",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0056",
+      "title": "Grocery run for the week",
+      "description": "Work block for grocery run for the week.",
+      "category": "Chores",
+      "priority": "Medium",
+      "status": "In Progress",
+      "created_at": "2026-10-01",
+      "due_date": "2026-11-22",
+      "completed_at": null,
+      "estimated_minutes": 60,
+      "actual_minutes": 0,
+      "tags": [
+        "shopping",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0057",
+      "title": "Water the balcony plants",
+      "description": "Work block for water the balcony plants.",
+      "category": "Chores",
+      "priority": "Low",
+      "status": "Completed",
+      "created_at": "2026-11-20",
+      "due_date": "2026-11-29",
+      "completed_at": "2026-12-02",
+      "estimated_minutes": 15,
+      "actual_minutes": 12,
+      "tags": [
+        "plants",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0058",
+      "title": "Fix squeaky door hinge",
+      "description": "Work block for fix squeaky door hinge.",
+      "category": "Chores",
+      "priority": "High",
+      "status": "Completed",
+      "created_at": "2026-11-14",
+      "due_date": "2026-11-21",
+      "completed_at": "2026-11-22",
+      "estimated_minutes": 20,
+      "actual_minutes": 18,
+      "tags": [
+        "repair",
+        "home"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0059",
+      "title": "Backup laptop to external drive",
+      "description": "Work block for backup laptop to external drive.",
+      "category": "Chores",
+      "priority": "High",
+      "status": "Pending",
+      "created_at": "2026-10-29",
+      "due_date": "2026-12-09",
+      "completed_at": null,
+      "estimated_minutes": 30,
+      "actual_minutes": 0,
+      "tags": [
+        "digital",
+        "backup"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "T-0060",
+      "title": "Take out recycling",
+      "description": "Work block for take out recycling.",
+      "category": "Chores",
+      "priority": "Critical",
+      "status": "Completed",
+      "created_at": "2026-09-23",
+      "due_date": "2026-10-01",
+      "completed_at": "2026-09-29",
+      "estimated_minutes": 10,
+      "actual_minutes": 12,
+      "tags": [
+        "cleaning",
+        "home"
+      ],
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Core runtime dependencies
+pandas>=2.0
+matplotlib>=3.7
+Pillow>=10.0
+reportlab>=4.0
+
+# Web dashboard
+streamlit>=1.30
+
+# Testing
+pytest>=8.0

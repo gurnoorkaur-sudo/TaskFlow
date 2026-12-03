@@ -1,0 +1,73 @@
+CLI evidence 4 - productivity analysis
+Captured: 2026-12-03
+Command: python scripts/capture_evidence.py
+Working data: temporary copy of data/tasks.json
+========================================================================
+
+====================================================================
+ TaskFlow v1.0.0 - Integrated Task & Productivity Management System
+ Today: 2026-12-03 | tasks on file: 60
+====================================================================
+
++------------------------------------------------------------------+
+|  1. Add a task            7. Complete a task                     |
+|  2. View tasks            8. Delete a task                       |
+|  3. Search tasks          9. Focus today (top 5)                 |
+|  4. Filter tasks         10. Productivity analysis               |
+|  5. Task details         11. Generate charts                     |
+|  6. Update a task        12. Export reports                      |
+|                                                                  |
+|  0. Exit                                                         |
++------------------------------------------------------------------+
+
+-- Productivity analysis --
+Metric                     | Value                   
+---------------------------+-------------------------
+Total tasks                | 60                      
+Completed                  | 36                      
+Active                     | 14                      
+Overdue                    | 8                       
+Due today                  | 1                       
+Due this week              | 3                       
+Completion rate            | 72.0%                   
+On-time rate               | 80.6%                   
+Overdue rate               | 57.1%                   
+Estimate accuracy          | 78.4%                   
+Average cycle time         | 5.9 days                
+Planned time               | 46h                     
+Logged time                | 27h 56m                 
+Current streak             | 1 day(s)                
+Longest streak             | 4 day(s)                
+
+Insights:
+  * Completion rate is 72.0% (36 completed of 50 considered tasks).
+  * Completions are down 7% over the last four weeks; consider a lighter plan.
+  * 8 active task(s) are overdue and 1 is due today. Study accounts for 3 of them.
+  * Finance is the strongest category (100% complete), while Personal trails at 60%.
+  * Estimate accuracy is 78%; tasks are taking longer than planned, so add buffer time.
+  * Current completion streak: 1 day(s); longest streak: 4 day(s).
+  * Focus next on: Prepare data structures viva notes.
+
+Category breakdown:
+Category     | Total   | Done    | Overdue   | Rate   
+-------------+---------+---------+-----------+--------
+Study        | 18      | 10      | 3         | 76.9%  
+Work         | 11      | 7       | 1         | 70.0%  
+Personal     | 11      | 6       | 2         | 60.0%  
+Health       | 7       | 5       | 1         | 71.4%  
+Finance      | 6       | 3       | 0         | 100.0% 
+Chores       | 7       | 5       | 1         | 71.4%  
+
+  [OK] Saved C:\Users\HP\OneDrive\Documents\Default Project\TaskFlow\artifacts\reports\metrics_summary.csv and productivity_summary.md.
+
++------------------------------------------------------------------+
+|  1. Add a task            7. Complete a task                     |
+|  2. View tasks            8. Delete a task                       |
+|  3. Search tasks          9. Focus today (top 5)                 |
+|  4. Filter tasks         10. Productivity analysis               |
+|  5. Task details         11. Generate charts                     |
+|  6. Update a task        12. Export reports                      |
+|                                                                  |
+|  0. Exit                                                         |
++------------------------------------------------------------------+
+Goodbye - keep the momentum going.

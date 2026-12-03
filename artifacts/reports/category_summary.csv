@@ -1,0 +1,7 @@
+﻿category,total,completed,active,overdue,completion_rate,estimated_minutes,actual_minutes,avg_cycle_days
+Study,18,10,3,3,76.9,1270,815,2.7
+Work,11,7,3,1,70.0,530,353,6.6
+Personal,11,6,4,2,60.0,330,176,6.3
+Health,7,5,2,1,71.4,265,188,9.4
+Finance,6,3,0,0,100.0,135,38,5.7
+Chores,7,5,2,1,71.4,230,106,7.2

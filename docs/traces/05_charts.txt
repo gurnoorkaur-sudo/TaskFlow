@@ -1,0 +1,43 @@
+CLI evidence 5 - chart generation
+Captured: 2026-12-03
+Command: python scripts/capture_evidence.py
+Working data: temporary copy of data/tasks.json
+========================================================================
+
+====================================================================
+ TaskFlow v1.0.0 - Integrated Task & Productivity Management System
+ Today: 2026-12-03 | tasks on file: 60
+====================================================================
+
++------------------------------------------------------------------+
+|  1. Add a task            7. Complete a task                     |
+|  2. View tasks            8. Delete a task                       |
+|  3. Search tasks          9. Focus today (top 5)                 |
+|  4. Filter tasks         10. Productivity analysis               |
+|  5. Task details         11. Generate charts                     |
+|  6. Update a task        12. Export reports                      |
+|                                                                  |
+|  0. Exit                                                         |
++------------------------------------------------------------------+
+
+-- Generate charts --
+  [OK] artifacts\plots\01_status_distribution.png
+  [OK] artifacts\plots\02_weekly_completion.png
+  [OK] artifacts\plots\03_category_performance.png
+  [OK] artifacts\plots\04_weekday_productivity.png
+  [OK] artifacts\plots\05_priority_completion.png
+  [OK] artifacts\plots\06_estimate_vs_actual.png
+  [OK] artifacts\plots\07_dashboard.png
+  7 chart(s) written to C:\Users\HP\OneDrive\Documents\Default Project\TaskFlow\artifacts\plots.
+
++------------------------------------------------------------------+
+|  1. Add a task            7. Complete a task                     |
+|  2. View tasks            8. Delete a task                       |
+|  3. Search tasks          9. Focus today (top 5)                 |
+|  4. Filter tasks         10. Productivity analysis               |
+|  5. Task details         11. Generate charts                     |
+|  6. Update a task        12. Export reports                      |
+|                                                                  |
+|  0. Exit                                                         |
++------------------------------------------------------------------+
+Goodbye - keep the momentum going.

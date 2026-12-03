@@ -1,0 +1,95 @@
+CLI evidence 6 - invalid, missing and boundary inputs handled gracefully
+Captured: 2026-12-03
+Command: python scripts/capture_evidence.py
+Working data: temporary copy of data/tasks.json
+========================================================================
+
+====================================================================
+ TaskFlow v1.0.0 - Integrated Task & Productivity Management System
+ Today: 2026-12-03 | tasks on file: 60
+====================================================================
+
++------------------------------------------------------------------+
+|  1. Add a task            7. Complete a task                     |
+|  2. View tasks            8. Delete a task                       |
+|  3. Search tasks          9. Focus today (top 5)                 |
+|  4. Filter tasks         10. Productivity analysis               |
+|  5. Task details         11. Generate charts                     |
+|  6. Update a task        12. Export reports                      |
+|                                                                  |
+|  0. Exit                                                         |
++------------------------------------------------------------------+
+  [ERROR] Invalid option. Choose a number from the menu.
+
++------------------------------------------------------------------+
+|  1. Add a task            7. Complete a task                     |
+|  2. View tasks            8. Delete a task                       |
+|  3. Search tasks          9. Focus today (top 5)                 |
+|  4. Filter tasks         10. Productivity analysis               |
+|  5. Task details         11. Generate charts                     |
+|  6. Update a task        12. Export reports                      |
+|                                                                  |
+|  0. Exit                                                         |
++------------------------------------------------------------------+
+
+-- Task details --
+  [ERROR] No task found with id 'T-9999'.
+
++------------------------------------------------------------------+
+|  1. Add a task            7. Complete a task                     |
+|  2. View tasks            8. Delete a task                       |
+|  3. Search tasks          9. Focus today (top 5)                 |
+|  4. Filter tasks         10. Productivity analysis               |
+|  5. Task details         11. Generate charts                     |
+|  6. Update a task        12. Export reports                      |
+|                                                                  |
+|  0. Exit                                                         |
++------------------------------------------------------------------+
+
+-- Add a task --
+  [ERROR] title: cannot be empty.
+
++------------------------------------------------------------------+
+|  1. Add a task            7. Complete a task                     |
+|  2. View tasks            8. Delete a task                       |
+|  3. Search tasks          9. Focus today (top 5)                 |
+|  4. Filter tasks         10. Productivity analysis               |
+|  5. Task details         11. Generate charts                     |
+|  6. Update a task        12. Export reports                      |
+|                                                                  |
+|  0. Exit                                                         |
++------------------------------------------------------------------+
+
+-- Add a task --
+  options: Study / Work / Personal / Health / Finance / Chores  [default: Study]
+  [ERROR] 'xyz' is not a valid choice.
+  options: Critical / High / Medium / Low  [default: Medium]
+  [ERROR] expected a date in YYYY-MM-DD format, got 'bad-date'. Try again (e.g. 2026-12-31).
+  [ERROR] Please enter a whole number.
+  [OK] Added T-0061: Error handling demo (due 2026-12-31, Medium).
+
++------------------------------------------------------------------+
+|  1. Add a task            7. Complete a task                     |
+|  2. View tasks            8. Delete a task                       |
+|  3. Search tasks          9. Focus today (top 5)                 |
+|  4. Filter tasks         10. Productivity analysis               |
+|  5. Task details         11. Generate charts                     |
+|  6. Update a task        12. Export reports                      |
+|                                                                  |
+|  0. Exit                                                         |
++------------------------------------------------------------------+
+
+-- Delete a task --
+  [ERROR] No task found with id 'T-9999'.
+
++------------------------------------------------------------------+
+|  1. Add a task            7. Complete a task                     |
+|  2. View tasks            8. Delete a task                       |
+|  3. Search tasks          9. Focus today (top 5)                 |
+|  4. Filter tasks         10. Productivity analysis               |
+|  5. Task details         11. Generate charts                     |
+|  6. Update a task        12. Export reports                      |
+|                                                                  |
+|  0. Exit                                                         |
++------------------------------------------------------------------+
+Goodbye - keep the momentum going.

@@ -1,0 +1,6 @@
+# Keep generated binary deliverables byte-for-byte.
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.jpeg binary

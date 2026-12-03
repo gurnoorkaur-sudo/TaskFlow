@@ -1,0 +1,94 @@
+CLI evidence 3 - search and filter
+Captured: 2026-12-03
+Command: python scripts/capture_evidence.py
+Working data: temporary copy of data/tasks.json
+========================================================================
+
+====================================================================
+ TaskFlow v1.0.0 - Integrated Task & Productivity Management System
+ Today: 2026-12-03 | tasks on file: 60
+====================================================================
+
++------------------------------------------------------------------+
+|  1. Add a task            7. Complete a task                     |
+|  2. View tasks            8. Delete a task                       |
+|  3. Search tasks          9. Focus today (top 5)                 |
+|  4. Filter tasks         10. Productivity analysis               |
+|  5. Task details         11. Generate charts                     |
+|  6. Update a task        12. Export reports                      |
+|                                                                  |
+|  0. Exit                                                         |
++------------------------------------------------------------------+
+
+-- Search tasks --
+  4 match(es) for 'python'.
+ID      | Title                              | Category   | Priority   | Status       | Due         | Est    | Tags            
+--------+------------------------------------+------------+------------+--------------+-------------+--------+-----------------
+T-0014  | Debug the productivity capstone... | Study      | Medium*    | Pending      | 2026-11-22  | 100m   | capstone, python
+T-0015  | Write unit tests for the task m... | Study      | High       | Completed    | 2026-10-28  | 85m    | testing, python 
+T-0002  | Revise Python decorators and ge... | Study      | High       | Completed    | 2026-11-05  | 60m    | python, revision
+T-0018  | Attend Python workshop             | Study      | Medium     | Completed    | 2026-11-10  | 120m   | workshop, python
+
++------------------------------------------------------------------+
+|  1. Add a task            7. Complete a task                     |
+|  2. View tasks            8. Delete a task                       |
+|  3. Search tasks          9. Focus today (top 5)                 |
+|  4. Filter tasks         10. Productivity analysis               |
+|  5. Task details         11. Generate charts                     |
+|  6. Update a task        12. Export reports                      |
+|                                                                  |
+|  0. Exit                                                         |
++------------------------------------------------------------------+
+
+-- Filter tasks (blank = any) --
+  36 task(s) match the filters.
+ID      | Title                              | Category   | Priority   | Status       | Due         | Est    | Tags            
+--------+------------------------------------+------------+------------+--------------+-------------+--------+-----------------
+T-0060  | Take out recycling                 | Chores     | Critical   | Completed    | 2026-10-01  | 10m    | cleaning, home  
+T-0023  | Review pull request for login m... | Work       | Critical   | Completed    | 2026-10-06  | 40m    | review, code    
+T-0046  | Doctor check-up                    | Health     | Critical   | Completed    | 2026-10-08  | 60m    | appointment, ...
+T-0009  | Build capstone project outline     | Study      | Critical   | Completed    | 2026-10-15  | 70m    | capstone, pla...
+T-0052  | File reimbursement claim           | Finance    | Critical   | Completed    | 2026-11-28  | 25m    | claim, deadline 
+T-0035  | Write journal reflection for th... | Personal   | Critical   | Completed    | 2026-11-29  | 25m    | reflection, j...
+T-0032  | Plan weekend trip itinerary        | Personal   | High       | Completed    | 2026-09-29  | 40m    | travel, planning
+T-0003  | Complete statistics problem set 4  | Study      | High       | Completed    | 2026-10-07  | 75m    | maths, deadline 
+T-0013  | Update internship portfolio        | Study      | High       | Completed    | 2026-10-12  | 60m    | career, writing 
+T-0026  | Plan next sprint backlog           | Work       | High       | Completed    | 2026-10-18  | 50m    | planning, agile 
+T-0015  | Write unit tests for the task m... | Study      | High       | Completed    | 2026-10-28  | 85m    | testing, python 
+T-0011  | Create flashcards for computer ... | Study      | High       | Completed    | 2026-10-31  | 35m    | revision, notes 
+T-0048  | Pay electricity bill               | Finance    | High       | Completed    | 2026-11-03  | 10m    | bill, deadline  
+T-0002  | Revise Python decorators and ge... | Study      | High       | Completed    | 2026-11-05  | 60m    | python, revision
+T-0045  | Track water intake for the day     | Health     | High       | Completed    | 2026-11-07  | 5m     | habit, nutrition
+T-0012  | Solve previous-year Java paper     | Study      | High       | Completed    | 2026-11-11  | 90m    | exam, java      
+T-0033  | Organize photo backups             | Personal   | High       | Completed    | 2026-11-15  | 45m    | digital, orga...
+T-0027  | Respond to recruiter follow-up ... | Work       | High       | Completed    | 2026-11-15  | 15m    | email, career   
+T-0058  | Fix squeaky door hinge             | Chores     | High       | Completed    | 2026-11-21  | 20m    | repair, home    
+T-0028  | Record demo video for capstone     | Work       | High       | Completed    | 2026-11-26  | 60m    | capstone, demo  
+T-0047  | Sleep before 11 pm for three ni... | Health     | High       | Completed    | 2026-12-02  | 0m     | habit, sleep    
+T-0020  | Prepare slides for client review   | Work       | Medium     | Completed    | 2026-09-28  | 90m    | slides, client  
+T-0043  | Meal prep for three days           | Health     | Medium     | Completed    | 2026-10-11  | 75m    | nutrition, co...
+T-0017  | Summarise research paper on pro... | Study      | Medium     | Completed    | 2026-10-11  | 45m    | reading, rese...
+T-0055  | Laundry and fold clothes           | Chores     | Medium     | Completed    | 2026-10-23  | 50m    | laundry, home   
+T-0036  | Buy birthday gift for friend       | Personal   | Medium     | Completed    | 2026-10-26  | 40m    | shopping, friend
+T-0018  | Attend Python workshop             | Study      | Medium     | Completed    | 2026-11-10  | 120m   | workshop, python
+T-0022  | Attend product sync meeting        | Work       | Medium     | Completed    | 2026-11-21  | 45m    | meeting, team   
+T-0016  | Practise pandas groupby exercises  | Study      | Medium     | Completed    | 2026-12-03  | 50m    | pandas, practice
+T-0041  | Morning run - 5 km                 | Health     | Medium     | Completed    | 2026-12-09  | 35m    | fitness, cardio 
+T-0025  | Write documentation for API end... | Work       | Low        | Completed    | 2026-10-11  | 60m    | docs, api       
+T-0030  | Book dentist appointment           | Personal   | Low        | Completed    | 2026-11-04  | 10m    | health, errand  
+T-0034  | Renew library membership           | Personal   | Low        | Completed    | 2026-11-12  | 15m    | errand          
+T-0053  | Track daily expenses               | Finance    | Low        | Completed    | 2026-11-20  | 10m    | habit, budget   
+T-0057  | Water the balcony plants           | Chores     | Low        | Completed    | 2026-11-29  | 15m    | plants, home    
+T-0054  | Deep clean study desk              | Chores     | Low        | Completed    | 2026-12-10  | 45m    | cleaning, desk  
+
++------------------------------------------------------------------+
+|  1. Add a task            7. Complete a task                     |
+|  2. View tasks            8. Delete a task                       |
+|  3. Search tasks          9. Focus today (top 5)                 |
+|  4. Filter tasks         10. Productivity analysis               |
+|  5. Task details         11. Generate charts                     |
+|  6. Update a task        12. Export reports                      |
+|                                                                  |
+|  0. Exit                                                         |
++------------------------------------------------------------------+
+Goodbye - keep the momentum going.

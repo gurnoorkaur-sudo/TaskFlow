@@ -1,0 +1,12 @@
+Storage evidence - corrupt JSON restored from the newest backup
+Captured: 2026-12-03
+Command: python scripts/capture_evidence.py
+Working data: temporary copy of data/tasks.json
+========================================================================
+
+Corrupted file: tasks.json
+Calling repository.load() ...
+Recovery message: tasks.json was corrupt (invalid JSON (Expecting value)); restored tasks_20261203_141143_572671.json.
+Recovered tasks: 1 -> ['Finish DBMS normalization assignment']
+Backups available: ['tasks_20261203_141143_572671.json']
+File is valid JSON again: True
