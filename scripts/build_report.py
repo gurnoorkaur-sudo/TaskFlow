@@ -1,4 +1,4 @@
-﻿"""Build the Phase 5 capstone report in Markdown, DOCX and black-and-white PDF.
+"""Build the Phase 5 capstone report in Markdown, DOCX and black-and-white PDF.
 
 The same content blocks are rendered three times: GitHub-friendly Markdown
 (with relative image links), a Word document (with embedded PNGs) and a
@@ -1081,7 +1081,9 @@ def main() -> int:
     target = docx_for(blocks, passed)
     print(f"wrote {target.relative_to(config.BASE_DIR)} ({target.stat().st_size:,} bytes)")
 
-    pdf = pdf_for(blocks)
+    import build_simple_pdf
+    build_simple_pdf.main()
+    pdf = REPORT_PDF
     print(f"wrote {pdf.relative_to(config.BASE_DIR)} ({pdf.stat().st_size:,} bytes)")
     return 0
 
