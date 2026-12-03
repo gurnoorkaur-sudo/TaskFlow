@@ -36,9 +36,18 @@ def main() -> None:
         footer="TaskFlow",
     )
 
-    b.title_page(
-        "TaskFlow",
-        ["BCA Semester 1 - Python Capstone", "Simple notes + screenshots"],
+    b.simple_cover(
+        "TASK FLOW",
+        "PYTHON CAPSTONE PROJECT",
+        [
+            "NAME-GURNOOR KAUR",
+            "ROLL NO-2601060069",
+            "COURSE-BCA(AI & DS)",
+            "SEMESTER-1",
+            "REPOSITORY URL-https://github.com/gurnoorkaur-sudo/TaskFlow",
+            "GITHUB PROFILE URL-https://github.com/gurnoorkaur-sudo/gurnoorkaur-sudo",
+            "DATE-3RD DECEMBER 2026",
+        ],
     )
 
     b.heading("Project", 1)

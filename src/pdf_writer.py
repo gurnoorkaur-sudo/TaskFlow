@@ -221,6 +221,16 @@ class PdfBuilder:
             ),
         }
 
+    def simple_cover(self, title: str, subtitle: str, details: Sequence[object]) -> None:
+        """Top-centre title, smaller subtitle, bottom-right details."""
+        self._cover = {
+            "title": plain(title),
+            "subtitle": plain(subtitle),
+            "details": [plain(d) for d in details],
+        }
+        self.story.append(Spacer(1, 1))
+        self.story.append(PageBreak())
+
     def title_page(self, title: str, lines: Sequence[object]) -> None:
         """Render a simple black-on-white cover page."""
         self.story.append(Spacer(1, 2.2 * inch))
@@ -332,6 +342,26 @@ class PdfBuilder:
 
     def _footer(self, canvas: Canvas, document: BaseDocTemplate) -> None:
         canvas.saveState()
+        cover = getattr(self, "_cover", None)
+        if document.page == 1 and cover:
+            canvas.setFillColor(INK)
+            page_width, page_height = document.pagesize
+            center_x = document.leftMargin + document.width / 2.0
+            # Title on top centre; smaller subtitle directly below it.
+            canvas.setFont("Helvetica-Bold", 26)
+            canvas.drawCentredString(center_x, page_height - document.topMargin + 8, cover["title"])
+            canvas.setFont("Helvetica", 14)
+            canvas.drawCentredString(center_x, page_height - document.topMargin - 20, cover["subtitle"])
+            # Details block on bottom right.
+            right_x = document.leftMargin + document.width
+            lines = cover["details"]
+            y = 0.55 * inch + (len(lines) - 1) * 13.0
+            canvas.setFont("Helvetica", 9.5)
+            for line in lines:
+                canvas.drawRightString(right_x, y, line)
+                y -= 13.0
+            canvas.restoreState()
+            return
         canvas.setStrokeColor(RULE)
         canvas.setLineWidth(0.5)
         canvas.line(document.leftMargin, 0.62 * inch, document.leftMargin + document.width, 0.62 * inch)
