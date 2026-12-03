@@ -1,4 +1,4 @@
-﻿# Rubric mapping â€” TaskFlow (100 marks)
+# Rubric mapping — TaskFlow (100 marks)
 
 This document points a marker directly at the evidence for each phase of the
 capstone. The same mapping appears in Section 5.3 of the generated report.
@@ -6,24 +6,24 @@ capstone. The same mapping appears in Section 5.3 of the generated report.
 | Phase | Marks | Requirement | Evidence |
 | --- | ---: | --- | --- |
 | **1. Design and planning** | 20 | Problem definition, users, scope, architecture, field dictionary, category logic, priority rules, storage design, expected outputs | [`docs/01_design.md`](01_design.md), report Sections 1 and 5, `README.md` architecture/table sections |
-| **2. CRUD and file storage** | 20 | Add, view, update, complete and delete tasks; persistent storage; search/filter; sample records; validation | `src/cli.py`, `src/manager.py`, `src/storage.py`, `src/models.py`, `data/tasks.json`, `data/tasks.csv`; traces 01â€“03 |
+| **2. CRUD and file storage** | 20 | Add, view, update, complete and delete tasks; persistent storage; search/filter; sample records; validation | `src/cli.py`, `src/manager.py`, `src/storage.py`, `src/models.py`, `data/tasks.json`, `data/tasks.csv`; traces 01–03 |
 | **3. Pandas analysis and charts** | 20 | Load stored data, compute meaningful metrics, visualise results, explain findings | `src/analytics.py`, `src/charts.py`, `artifacts/plots/*.png`, `artifacts/reports/*`, report Section 3 |
 | **4. Testing and exception handling** | 20 | Valid, invalid and boundary cases; graceful failures; reproducible test evidence | `tests/` (115 passing cases), `conftest.py`, `docs/traces/06_error_handling.txt`, `docs/traces/07_storage_recovery.txt`, `docs/traces/08_test_run.txt` |
 | **5. Final report and demo** | 20 | README, setup instructions, report (DOCX + minimal-colour PDF), real screenshots, output traces, coherent demo | `README.md`, `docs/CAPSTONE_REPORT.md`, `docs/REPORT.docx`, `docs/REPORT.pdf`, `docs/screenshots/*`, `docs/traces/*`, `docs/03_demo_script.md` |
 
 ## Phase 1 evidence
 
-- Problem statement and guiding question: `docs/01_design.md` Â§1.
-- User table and use cases: Â§2.
-- Scope and out-of-scope items: Â§3.
-- Architecture diagram and user flow: Â§4.
-- Complete field dictionary: Â§5.
-- Category logic: Â§6.
-- Deadline-aware priority rules with worked examples: Â§7.
-- Status lifecycle: Â§8.
-- JSON schema, atomic writes, backups, recovery and CSV export: Â§9.
-- Expected outputs table: Â§10.
-- Validation/error matrix and success criteria: Â§11â€“12.
+- Problem statement and guiding question: `docs/01_design.md` §1.
+- User table and use cases: §2.
+- Scope and out-of-scope items: §3.
+- Architecture diagram and user flow: §4.
+- Complete field dictionary: §5.
+- Category logic: §6.
+- Deadline-aware priority rules with worked examples: §7.
+- Status lifecycle: §8.
+- JSON schema, atomic writes, backups, recovery and CSV export: §9.
+- Expected outputs table: §10.
+- Validation/error matrix and success criteria: §11–12.
 
 ## Phase 2 evidence
 
@@ -97,4 +97,3 @@ python scripts/run_tests.py
 python scripts/capture_cli_screenshots.ps1
 python scripts/build_report.py
 ```
-
