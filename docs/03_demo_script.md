@@ -1,4 +1,4 @@
-# Demo script — TaskFlow (5–7 minutes)
+﻿# Demo script â€” TaskFlow (5â€“7 minutes)
 
 Use this order so the demo proves the five phases quickly. Keep the CLI open in
 one terminal and the Streamlit dashboard open in a browser.
@@ -30,13 +30,13 @@ and the web dashboard share the same validation, storage and analytics layer."
 
 In the CLI:
 
-1. Option **2** — view tasks, choose sort by priority; point out the `*` marker
+1. Option **2** â€” view tasks, choose sort by priority; point out the `*` marker
    for deadline-escalated priority.
-2. Option **3** — search `python`; show that title, tags and notes are searched.
-3. Option **9** — Focus Today; explain that overdue/due-today tasks become
+2. Option **3** â€” search `python`; show that title, tags and notes are searched.
+3. Option **9** â€” Focus Today; explain that overdue/due-today tasks become
    Critical automatically.
-4. Option **1** — add `Prepare capstone demo` with a due date and estimate.
-5. Option **7** — complete the new task and log actual minutes.
+4. Option **1** â€” add `Prepare capstone demo` with a due date and estimate.
+5. Option **7** â€” complete the new task and log actual minutes.
 
 In the dashboard:
 
@@ -57,13 +57,10 @@ In the CLI choose **10** (productivity analysis). Highlight:
 
 Then choose **11** to regenerate charts and open `artifacts/plots/`:
 
-- `01_status_distribution.png` — status mix.
-- `02_weekly_completion.png` — ten-week trend and moving average.
-- `03_category_performance.png` — category rate vs overdue risk.
-- `04_weekday_productivity.png` — which days actually finish work.
-- `05_priority_completion.png` — whether urgency matches completion.
-- `06_estimate_vs_actual.png` — points above the line were underestimated.
-- `07_dashboard.png` — all views together.
+- `01_status_distribution.png` â€” status mix.
+- `02_weekly_completion.png` â€” ten-week trend and moving average.
+- `03_category_performance.png` â€” category rate vs overdue risk.
+- `05_priority_completion.png` â€” whether urgency matches completion.
 
 In the dashboard open **Analytics**; show the same KPIs, insights, category
 breakdown and charts.
@@ -75,10 +72,10 @@ CLI text, the dashboard, the CSV exports and the charts cannot disagree."
 
 In the CLI:
 
-1. Choose **99** — invalid menu option handled without crashing.
-2. Choose **5** and enter `T-9999` — missing id handled.
+1. Choose **99** â€” invalid menu option handled without crashing.
+2. Choose **5** and enter `T-9999` â€” missing id handled.
 3. Add a task with an empty title, then an invalid date, then an invalid
-   category, and finally valid values — each prompt retries.
+   category, and finally valid values â€” each prompt retries.
 4. Show `docs/traces/07_storage_recovery.txt` and explain automatic recovery
    from the newest backup after a corrupted JSON file.
 
@@ -103,7 +100,7 @@ Show:
 
 **Closing line:** "TaskFlow covers design, CRUD with file storage, Pandas
 analysis and charts, testing with exception handling, and a reproducible final
-report and demo — all in one application."
+report and demo â€” all in one application."
 
 ## Likely questions
 
@@ -111,8 +108,9 @@ report and demo — all in one application."
 | --- | --- |
 | Why JSON instead of SQLite? | The assignment requires file storage. JSON is human-readable, diff-friendly and supports the nested tags used here. The repository layer could be swapped without changing the CLI or dashboard. |
 | What happens if two tasks have the same title? | IDs are independent and auto-generated; title is not a key. |
-| How is priority escalated? | Overdue or due today → Critical; due within 1–2 days → one level higher, capped at Critical; terminal tasks are not escalated. |
+| How is priority escalated? | Overdue or due today â†’ Critical; due within 1â€“2 days â†’ one level higher, capped at Critical; terminal tasks are not escalated. |
 | How is estimate accuracy calculated? | 100% minus the mean absolute percentage error between planned and actual minutes for completed tasks with a non-zero estimate. |
 | Why exclude cancelled tasks? | A cancelled task was never expected to finish, so counting it as incomplete would distort the completion rate. |
 | What if the JSON is corrupted? | The app tries the newest backup first, restores it, and reports the recovery. If no backup is readable, it raises a clear `StorageError`. |
-| Are the tests isolated? | Yes — each repository test uses `tmp_path`, and CLI tests use temporary repositories with scripted input. |
+| Are the tests isolated? | Yes â€” each repository test uses `tmp_path`, and CLI tests use temporary repositories with scripted input. |
+

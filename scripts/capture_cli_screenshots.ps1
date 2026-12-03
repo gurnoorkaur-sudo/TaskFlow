@@ -50,7 +50,10 @@ $root = Split-Path $PSScriptRoot -Parent
 $screenshots = Join-Path $root 'docs\screenshots'
 $jobs = @(
     @{ File = 'cli_tasks.png'; Answers = @('3', 'SQL') },
-    @{ File = 'cli_analytics.png'; Answers = @('10') }
+    @{ File = 'cli_focus_today.png'; Answers = @('9') },
+    @{ File = 'cli_task_details.png'; Answers = @('5', 'T-0007') },
+    @{ File = 'cli_analytics.png'; Answers = @('10') },
+    @{ File = 'cli_charts.png'; Answers = @('11') }
 )
 $topmost = [IntPtr](-1)
 

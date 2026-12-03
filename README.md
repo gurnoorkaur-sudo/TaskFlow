@@ -1,9 +1,9 @@
-# TaskFlow
+﻿# TaskFlow
 
 [![tests](https://img.shields.io/badge/tests-115%20passing-brightgreen)](https://github.com/gurnoorkaur-sudo/TaskFlow/actions/workflows/tests.yml)
 [![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-**Integrated Task & Productivity Management System** — a Python capstone project that manages tasks, analyses productivity with Pandas, and generates labelled visual insights.
+**Integrated Task & Productivity Management System** â€” a Python capstone project that manages tasks, analyses productivity with Pandas, and generates labelled visual insights.
 
 TaskFlow is **one application with two interfaces** (a terminal menu and a Streamlit dashboard) built on the same validated service layer and the same `data/tasks.json` file.
 
@@ -21,19 +21,19 @@ python -m pytest -q           # 115 automated tests
 | --- | --- | --- |
 | **1. Design** | Problem definition, field dictionary, category logic, priority rules, storage schema, architecture | [`docs/01_design.md`](docs/01_design.md) |
 | **2. Implementation** | Add, view, update, complete, delete, search, filter, sort, focus list, CSV/JSON persistence, validation | [`src/manager.py`](src/manager.py), [`src/storage.py`](src/storage.py), [`src/cli.py`](src/cli.py) |
-| **3. Analysis** | Completion rate, overdue risk, on-time rate, effort accuracy, streaks, weekly trend, category/weekday/priority breakdowns, written insights, 7 charts | [`src/analytics.py`](src/analytics.py), [`src/charts.py`](src/charts.py) |
+| **3. Analysis** | Completion rate, overdue risk, on-time rate, effort accuracy, streaks, weekly trend, category/weekday/priority breakdowns, written insights, 4 charts | [`src/analytics.py`](src/analytics.py), [`src/charts.py`](src/charts.py) |
 | **4. Testing** | 115 pytest cases across models, storage, manager, analytics, reports and the CLI, including invalid and boundary inputs | [`tests/`](tests/) |
 | **5. Report** | README, design document, generated Markdown + DOCX + minimal-colour PDF report, terminal traces, chart images, real dashboard and CLI screenshots | [`docs/`](docs/) |
 
 ## Highlights
 
-- **Deadline-aware priority** — overdue or due-today tasks automatically become Critical; due within two days is raised one level.
-- **Atomic JSON storage** — temp-file write + `os.replace`, timestamped backups, and automatic recovery from a corrupt file.
-- **Pandas analytics** — totals, rates, cycle time, estimate accuracy, completion streaks, ten-week trend and automatic insights.
-- **Seven labelled charts** — status donut, weekly trend with moving average, category performance, weekday productivity, priority completion, estimate-vs-actual scatter, and a combined dashboard.
-- **60 realistic sample tasks** — ten weeks of completions, overdue work and effort data so the analysis is meaningful immediately.
-- **Two interfaces, one source of truth** — anything added in the CLI appears in the dashboard and vice versa.
-- **No database or external API** — fully local, reproducible and easy to mark.
+- **Deadline-aware priority** â€” overdue or due-today tasks automatically become Critical; due within two days is raised one level.
+- **Atomic JSON storage** â€” temp-file write + `os.replace`, timestamped backups, and automatic recovery from a corrupt file.
+- **Pandas analytics** â€” totals, rates, cycle time, estimate accuracy, completion streaks, ten-week trend and automatic insights.
+- **Seven labelled charts** â€” status donut, weekly trend with moving average, category performance, weekday productivity, priority completion, estimate-vs-actual scatter, and a combined dashboard.
+- **60 realistic sample tasks** â€” ten weeks of completions, overdue work and effort data so the analysis is meaningful immediately.
+- **Two interfaces, one source of truth** â€” anything added in the CLI appears in the dashboard and vice versa.
+- **No database or external API** â€” fully local, reproducible and easy to mark.
 
 ---
 
@@ -109,9 +109,9 @@ Expected: `115 passed`.
 | 6 | Update any user-editable field |
 | 7 | Complete a task and log actual minutes |
 | 8 | Delete a task with confirmation |
-| 9 | Focus Today — top five open tasks by effective urgency |
+| 9 | Focus Today â€” top five open tasks by effective urgency |
 | 10 | Productivity analysis (KPIs, insights, category table, exported summary) |
-| 11 | Generate all seven PNG charts |
+| 11 | Generate all PNG charts |
 | 12 | Export `tasks.csv`, metrics CSV and Markdown summary |
 | 0 | Exit |
 
@@ -134,7 +134,7 @@ Metrics computed in `src/analytics.py`:
 - completion rate (cancelled tasks excluded from the denominator)
 - overdue count/rate and tasks due today/this week
 - on-time completion rate
-- average cycle time (created → completed)
+- average cycle time (created â†’ completed)
 - estimate accuracy from planned vs actual minutes
 - current and longest daily completion streaks
 - ten-week completion trend and four-week comparison
@@ -145,10 +145,7 @@ Charts written to `artifacts/plots/`:
 1. `01_status_distribution.png`
 2. `02_weekly_completion.png`
 3. `03_category_performance.png`
-4. `04_weekday_productivity.png`
-5. `05_priority_completion.png`
-6. `06_estimate_vs_actual.png`
-7. `07_dashboard.png`
+4. `05_priority_completion.png`
 
 Automatic insights are generated from the data, for example:
 
@@ -160,44 +157,44 @@ Automatic insights are generated from the data, for example:
 
 ```text
 TaskFlow/
-├── app.py                     # launcher for the terminal application
-├── dashboard.py               # Streamlit dashboard
-├── src/
-│   ├── config.py              # paths, categories, priorities, limits
-│   ├── models.py              # Task dataclass, validation, derived fields
-│   ├── exceptions.py          # domain exception hierarchy
-│   ├── storage.py             # atomic JSON, backups, CSV export
-│   ├── manager.py             # CRUD, search, filter, sort, focus
-│   ├── analytics.py           # Pandas metrics, streaks, insights
-│   ├── charts.py              # Matplotlib figures and batch export
-│   ├── reports.py             # tables, detail blocks, Markdown summary
-│   └── cli.py                 # menu loop and input validation
-├── data/
-│   ├── seed_tasks.json        # reproducible sample records
-│   ├── tasks.json             # live source of truth (versioned)
-│   ├── tasks.csv              # derived export
-│   └── tasks_completed.csv    # completed-only export
-├── artifacts/
-│   ├── plots/                 # seven PNG charts
-│   └── reports/               # metrics CSV + Markdown summary
-├── docs/
-│   ├── 01_design.md           # Phase 1 design document
-│   ├── 02_rubric_mapping.md   # phase-by-phase evidence map
-│   ├── 03_demo_script.md      # 5-7 minute walkthrough
-│   ├── CAPSTONE_REPORT.md     # generated report (Markdown)
-│   ├── REPORT.docx            # generated report (Word)
-│   ├── REPORT.pdf             # generated report (minimal-colour PDF)
-│   ├── traces/                # reproducible output transcripts
-│   └── screenshots/           # real dashboard and CLI screenshots
-├── scripts/
-│   ├── generate_seed.py       # rebuild sample data
-│   ├── capture_evidence.py    # regenerate terminal traces and charts
-│   ├── run_tests.py           # tests + saved test trace
-│   ├── capture_cli_screenshots.ps1  # real Windows Terminal captures
-│   └── build_report.py        # rebuild Markdown + DOCX + PDF report
-├── tests/                     # 115 pytest cases
-├── conftest.py                # shared fixtures
-└── requirements.txt
+â”œâ”€â”€ app.py                     # launcher for the terminal application
+â”œâ”€â”€ dashboard.py               # Streamlit dashboard
+â”œâ”€â”€ src/
+â”‚   â”œâ”€â”€ config.py              # paths, categories, priorities, limits
+â”‚   â”œâ”€â”€ models.py              # Task dataclass, validation, derived fields
+â”‚   â”œâ”€â”€ exceptions.py          # domain exception hierarchy
+â”‚   â”œâ”€â”€ storage.py             # atomic JSON, backups, CSV export
+â”‚   â”œâ”€â”€ manager.py             # CRUD, search, filter, sort, focus
+â”‚   â”œâ”€â”€ analytics.py           # Pandas metrics, streaks, insights
+â”‚   â”œâ”€â”€ charts.py              # Matplotlib figures and batch export
+â”‚   â”œâ”€â”€ reports.py             # tables, detail blocks, Markdown summary
+â”‚   â””â”€â”€ cli.py                 # menu loop and input validation
+â”œâ”€â”€ data/
+â”‚   â”œâ”€â”€ seed_tasks.json        # reproducible sample records
+â”‚   â”œâ”€â”€ tasks.json             # live source of truth (versioned)
+â”‚   â”œâ”€â”€ tasks.csv              # derived export
+â”‚   â””â”€â”€ tasks_completed.csv    # completed-only export
+â”œâ”€â”€ artifacts/
+â”‚   â”œâ”€â”€ plots/                 # four PNG charts
+â”‚   â””â”€â”€ reports/               # metrics CSV + Markdown summary
+â”œâ”€â”€ docs/
+â”‚   â”œâ”€â”€ 01_design.md           # Phase 1 design document
+â”‚   â”œâ”€â”€ 02_rubric_mapping.md   # phase-by-phase evidence map
+â”‚   â”œâ”€â”€ 03_demo_script.md      # 5-7 minute walkthrough
+â”‚   â”œâ”€â”€ CAPSTONE_REPORT.md     # generated report (Markdown)
+â”‚   â”œâ”€â”€ REPORT.docx            # generated report (Word)
+â”‚   â”œâ”€â”€ REPORT.pdf             # generated report (minimal-colour PDF)
+â”‚   â”œâ”€â”€ traces/                # reproducible output transcripts
+â”‚   â””â”€â”€ screenshots/           # real dashboard and CLI screenshots
+â”œâ”€â”€ scripts/
+â”‚   â”œâ”€â”€ generate_seed.py       # rebuild sample data
+â”‚   â”œâ”€â”€ capture_evidence.py    # regenerate terminal traces and charts
+â”‚   â”œâ”€â”€ run_tests.py           # tests + saved test trace
+â”‚   â”œâ”€â”€ capture_cli_screenshots.ps1  # real Windows Terminal captures
+â”‚   â””â”€â”€ build_report.py        # rebuild Markdown + DOCX + PDF report
+â”œâ”€â”€ tests/                     # 115 pytest cases
+â”œâ”€â”€ conftest.py                # shared fixtures
+â””â”€â”€ requirements.txt
 ```
 
 ## Data model
@@ -205,14 +202,14 @@ TaskFlow/
 | Field | Rule |
 | --- | --- |
 | `id` | `T-0001`, auto-generated and immutable |
-| `title` | 1–120 characters |
+| `title` | 1â€“120 characters |
 | `category` | Study, Work, Personal, Health, Finance, Chores |
 | `priority` | Critical, High, Medium, Low |
 | `status` | Pending, In Progress, Completed, Cancelled |
 | `created_at`, `due_date` | ISO dates; due cannot precede creation |
 | `completed_at` | required only when status is Completed |
-| `estimated_minutes`, `actual_minutes` | whole numbers, 0–1440 |
-| `tags` | up to 5 labels, each ≤20 characters |
+| `estimated_minutes`, `actual_minutes` | whole numbers, 0â€“1440 |
+| `tags` | up to 5 labels, each â‰¤20 characters |
 | `notes` | up to 1000 characters |
 
 The full dictionary and priority worked examples are in
@@ -257,5 +254,6 @@ python scripts/build_report.py              # Markdown + DOCX + PDF report
 
 ## Author
 
-**Gurnoor Kaur** — Python capstone project, 2026.
+**Gurnoor Kaur** â€” Python capstone project, 2026.
+
 

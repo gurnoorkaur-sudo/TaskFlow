@@ -88,10 +88,11 @@ def markup(text: object) -> str:
 class PdfBuilder:
     """Build a black-and-white A4 PDF from the shared report blocks."""
 
-    def __init__(self, title: str, author: str = "", subject: str = "") -> None:
+    def __init__(self, title: str, author: str = "", subject: str = "", footer: str = "TaskFlow capstone report | Gurnoor Kaur") -> None:
         self.title = plain(title)
         self.author = plain(author)
         self.subject = plain(subject)
+        self.footer = plain(footer)
         self.story: list[object] = []
         self._buffers: list[io.BytesIO] = []
 
@@ -336,6 +337,6 @@ class PdfBuilder:
         canvas.line(document.leftMargin, 0.62 * inch, document.leftMargin + document.width, 0.62 * inch)
         canvas.setFillColor(MUTED)
         canvas.setFont("Helvetica", 7.5)
-        canvas.drawString(document.leftMargin, 0.44 * inch, "TaskFlow capstone report | Gurnoor Kaur")
+        canvas.drawString(document.leftMargin, 0.44 * inch, self.footer)
         canvas.drawRightString(document.leftMargin + document.width, 0.44 * inch, f"Page {document.page}")
         canvas.restoreState()

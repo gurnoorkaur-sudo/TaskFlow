@@ -207,7 +207,7 @@ with overview_tab:
             st.markdown(f"- {insight}")
 
     st.subheader("Full dashboard")
-    plot(dashboard_chart(report, manager.all()), "All six views in one image (also exported as 07_dashboard.png).")
+    plot(dashboard_chart(report, manager.all()), "All six views in one image.")
 
 # ---------------------------------------------------------------------------
 # Tasks

@@ -1,4 +1,4 @@
-"""Build the Phase 5 capstone report in Markdown, DOCX and black-and-white PDF.
+﻿"""Build the Phase 5 capstone report in Markdown, DOCX and black-and-white PDF.
 
 The same content blocks are rendered three times: GitHub-friendly Markdown
 (with relative image links), a Word document (with embedded PNGs) and a
@@ -58,7 +58,7 @@ CHART_CAPTIONS = {
         "actually finish work, which is more useful than which days feel busy."
     ),
     "05_priority_completion.png": (
-        "Figure 5. Completion rate by priority. It tests whether urgent work is "
+        "Figure 4. Completion rate by priority. It tests whether urgent work is "
         "really the work that gets finished."
     ),
     "06_estimate_vs_actual.png": (
@@ -238,7 +238,7 @@ def build_blocks(report, tasks: list[Task], manager: TaskManager, passed: int) -
                 "timestamped backups and a derived CSV export.",
                 "Analysis is reproducible: every KPI and chart is generated from "
                 "the records in data/tasks.json.",
-                "Evidence is included: terminal traces, seven chart images, dashboard "
+                "Evidence is included: terminal traces, key chart images, dashboard "
                 "screenshots, a Markdown report and a Word report.",
             ]
         )
@@ -502,7 +502,7 @@ Reopen: Completed -> Pending / In Progress (completed_at is cleared)
                 ("8", "Delete a task with confirmation"),
                 ("9", "Focus Today - top five open tasks"),
                 ("10", "Productivity analysis and CSV/Markdown summary export"),
-                ("11", "Generate all seven PNG charts"),
+                ("11", "Generate all PNG charts"),
                 ("12", "Export tasks.csv, metrics CSV and Markdown summary"),
                 ("0", "Exit"),
             ],
@@ -638,18 +638,16 @@ Reopen: Completed -> Pending / In Progress (completed_at is cleared)
         "01_status_distribution.png",
         "02_weekly_completion.png",
         "03_category_performance.png",
-        "04_weekday_productivity.png",
         "05_priority_completion.png",
-        "06_estimate_vs_actual.png",
-        "07_dashboard.png",
     ):
         blocks.append(image(filename, CHART_CAPTIONS[filename]))
     blocks.append(
         paragraph(
-            "Together the charts answer the guiding question. The deadline-aware "
-            "priority rule decides what to do today; the weekly trend, weekday pattern "
-            "and effort scatter explain how realistic the plan is; and the category "
-            "and priority views show where work is actually being finished."
+            "Together the key charts answer the guiding question. The deadline-aware "
+            "priority rule decides what to do today; the weekly trend explains how "
+            "realistic the plan is; and the category and priority views show where "
+            "work is actually being finished. Fuller breakdowns appear in the tables "
+            "above and in the dashboard screenshots."
         )
     )
 
@@ -799,7 +797,7 @@ python scripts/build_report.py               # Markdown + DOCX + PDF
             [
                 ("Design", "20", "docs/01_design.md; Sections 1 and 5 of this report"),
                 ("CRUD and file storage", "20", "src/cli.py, src/manager.py, src/storage.py; traces 01-03"),
-                ("Pandas analysis and charts", "20", "src/analytics.py, src/charts.py, artifacts/, Figures 1-7"),
+                ("Pandas analysis and charts", "20", "src/analytics.py, src/charts.py, artifacts/, Figures 1-4"),
                 ("Testing and exception handling", "20", "115 pytest cases; traces 06-08; Section 4"),
                 ("Final report and demo", "20", "README, this report, REPORT.docx/PDF, screenshots and traces"),
             ],
@@ -807,38 +805,21 @@ python scripts/build_report.py               # Markdown + DOCX + PDF
         )
     )
 
-    overview = config.SCREENSHOTS_DIR / "dashboard_overview.png"
-    analytics_shot = config.SCREENSHOTS_DIR / "dashboard_analytics.png"
-    cli_tasks = config.SCREENSHOTS_DIR / "cli_tasks.png"
-    cli_analytics = config.SCREENSHOTS_DIR / "cli_analytics.png"
-    available_shots = [path for path in (overview, analytics_shot, cli_tasks, cli_analytics) if path.exists()]
+    shots_dir = config.SCREENSHOTS_DIR
+    screenshots = [
+        ("dashboard_overview.png", "Streamlit Overview tab with KPIs, trend, status mix and Focus Today."),
+        ("dashboard_analytics.png", "Streamlit Analytics tab with KPI table, breakdowns and charts."),
+        ("cli_tasks.png", "Real Windows Terminal capture of a task search and the matching table."),
+        ("cli_focus_today.png", "Real Windows Terminal capture of the Focus Today view."),
+        ("cli_task_details.png", "Real Windows Terminal capture of a task detail record."),
+        ("cli_analytics.png", "Real Windows Terminal capture of the productivity analysis."),
+        ("cli_charts.png", "Real Windows Terminal capture of chart generation output."),
+    ]
+    available_shots = [(name, caption) for name, caption in screenshots if (shots_dir / name).exists()]
     if available_shots:
         blocks.append(heading(2, "5.4 Interface screenshots"))
-        if overview.exists():
-            blocks.append(
-                screenshot(
-                    "dashboard_overview.png",
-                    "Figure 8. Streamlit Overview tab with KPIs, trend, status mix and Focus Today.",
-                )
-            )
-        if analytics_shot.exists():
-            blocks.append(
-                screenshot(
-                    "dashboard_analytics.png",
-                    "Figure 9. Streamlit Analytics tab with KPI table, breakdowns and charts.",
-                )
-            )
-        if cli_tasks.exists():
-            blocks.append(
-                screenshot("cli_tasks.png", "Figure 10. Real Windows Terminal capture of a task search and the matching table.")
-            )
-        if cli_analytics.exists():
-            blocks.append(
-                screenshot(
-                    "cli_analytics.png",
-                    "Figure 11. Real Windows Terminal capture of the productivity analysis.",
-                )
-            )
+        for index, (name, caption) in enumerate(available_shots, start=5):
+            blocks.append(screenshot(name, f"Figure {index}. {caption}"))
 
     # -- Limitations and conclusion -----------------------------------------
     blocks.append(heading(1, "6. Limitations and future work"))
@@ -1006,7 +987,7 @@ def docx_for(blocks: list[tuple[str, Any]], passed: int) -> Path:
         [
             "Gurnoor Kaur",
             "Integrated Task & Productivity Management System",
-            "60 sample tasks  |  7 charts  |  " + f"{passed} automated tests",
+            "60 sample tasks  |  4 charts  |  " + f"{passed} automated tests",
             date.today().strftime("%d %B %Y"),
         ],
     )
@@ -1045,7 +1026,7 @@ def pdf_for(blocks: list[tuple[str, Any]]) -> Path:
         [
             "Gurnoor Kaur",
             "Integrated Task & Productivity Management System",
-            f"60 sample tasks  |  7 charts  |  {test_count()} automated tests",
+            f"60 sample tasks  |  4 charts  |  {test_count()} automated tests",
             date.today().strftime("%d %B %Y"),
         ],
     )
@@ -1107,3 +1088,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

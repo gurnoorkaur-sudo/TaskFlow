@@ -35,7 +35,7 @@ The submitted sample contains 60 fictional tasks across ten weeks. 36 tasks are 
 - One application, two interfaces: the terminal menu is the core app; the Streamlit dashboard reads the same service layer and JSON file.
 - File storage is deliberately used: atomic JSON writes, rolling timestamped backups and a derived CSV export.
 - Analysis is reproducible: every KPI and chart is generated from the records in data/tasks.json.
-- Evidence is included: terminal traces, seven chart images, dashboard screenshots, a Markdown report and a Word report.
+- Evidence is included: terminal traces, key chart images, dashboard screenshots, a Markdown report and a Word report.
 
 
 ## 1. Phase 1 - Design and planning
@@ -216,7 +216,7 @@ Completing a task sets completed_at and records actual minutes. Reopening clears
 | 8 | Delete a task with confirmation |
 | 9 | Focus Today - top five open tasks |
 | 10 | Productivity analysis and CSV/Markdown summary export |
-| 11 | Generate all seven PNG charts |
+| 11 | Generate all PNG charts |
 | 12 | Export tasks.csv, metrics CSV and Markdown summary |
 | 0 | Exit |
 
@@ -357,23 +357,11 @@ In this sample the strongest category is Finance (100%) and the weakest is Perso
 
 *Figure 3. Category performance. Bars compare completion rate, with overdue counts shown alongside so a high rate cannot hide risk.*
 
-![Figure 4. Weekday productivity. Completion dates reveal which days actually finish work, which is more useful than which days feel busy.](../artifacts/plots/04_weekday_productivity.png)
+![Figure 4. Completion rate by priority. It tests whether urgent work is really the work that gets finished.](../artifacts/plots/05_priority_completion.png)
 
-*Figure 4. Weekday productivity. Completion dates reveal which days actually finish work, which is more useful than which days feel busy.*
+*Figure 4. Completion rate by priority. It tests whether urgent work is really the work that gets finished.*
 
-![Figure 5. Completion rate by priority. It tests whether urgent work is really the work that gets finished.](../artifacts/plots/05_priority_completion.png)
-
-*Figure 5. Completion rate by priority. It tests whether urgent work is really the work that gets finished.*
-
-![Figure 6. Planned versus actual effort per completed task. Points above the diagonal took longer than planned.](../artifacts/plots/06_estimate_vs_actual.png)
-
-*Figure 6. Planned versus actual effort per completed task. Points above the diagonal took longer than planned.*
-
-![Figure 7. Combined dashboard: all six analytical views assembled from the same metrics used by the CLI and the Streamlit app.](../artifacts/plots/07_dashboard.png)
-
-*Figure 7. Combined dashboard: all six analytical views assembled from the same metrics used by the CLI and the Streamlit app.*
-
-Together the charts answer the guiding question. The deadline-aware priority rule decides what to do today; the weekly trend, weekday pattern and effort scatter explain how realistic the plan is; and the category and priority views show where work is actually being finished.
+Together the key charts answer the guiding question. The deadline-aware priority rule decides what to do today; the weekly trend explains how realistic the plan is; and the category and priority views show where work is actually being finished. Fuller breakdowns appear in the tables above and in the dashboard screenshots.
 
 ---
 
@@ -504,28 +492,40 @@ python scripts/build_report.py               # Markdown + DOCX + PDF
 | --- | --- | --- |
 | Design | 20 | docs/01_design.md; Sections 1 and 5 of this report |
 | CRUD and file storage | 20 | src/cli.py, src/manager.py, src/storage.py; traces 01-03 |
-| Pandas analysis and charts | 20 | src/analytics.py, src/charts.py, artifacts/, Figures 1-7 |
+| Pandas analysis and charts | 20 | src/analytics.py, src/charts.py, artifacts/, Figures 1-4 |
 | Testing and exception handling | 20 | 115 pytest cases; traces 06-08; Section 4 |
 | Final report and demo | 20 | README, this report, REPORT.docx/PDF, screenshots and traces |
 
 
 ### 5.4 Interface screenshots
 
-![Figure 8. Streamlit Overview tab with KPIs, trend, status mix and Focus Today.](../docs/screenshots/dashboard_overview.png)
+![Figure 5. Streamlit Overview tab with KPIs, trend, status mix and Focus Today.](../docs/screenshots/dashboard_overview.png)
 
-*Figure 8. Streamlit Overview tab with KPIs, trend, status mix and Focus Today.*
+*Figure 5. Streamlit Overview tab with KPIs, trend, status mix and Focus Today.*
 
-![Figure 9. Streamlit Analytics tab with KPI table, breakdowns and charts.](../docs/screenshots/dashboard_analytics.png)
+![Figure 6. Streamlit Analytics tab with KPI table, breakdowns and charts.](../docs/screenshots/dashboard_analytics.png)
 
-*Figure 9. Streamlit Analytics tab with KPI table, breakdowns and charts.*
+*Figure 6. Streamlit Analytics tab with KPI table, breakdowns and charts.*
 
-![Figure 10. Real Windows Terminal capture of a task search and the matching table.](../docs/screenshots/cli_tasks.png)
+![Figure 7. Real Windows Terminal capture of a task search and the matching table.](../docs/screenshots/cli_tasks.png)
 
-*Figure 10. Real Windows Terminal capture of a task search and the matching table.*
+*Figure 7. Real Windows Terminal capture of a task search and the matching table.*
 
-![Figure 11. Real Windows Terminal capture of the productivity analysis.](../docs/screenshots/cli_analytics.png)
+![Figure 8. Real Windows Terminal capture of the Focus Today view.](../docs/screenshots/cli_focus_today.png)
 
-*Figure 11. Real Windows Terminal capture of the productivity analysis.*
+*Figure 8. Real Windows Terminal capture of the Focus Today view.*
+
+![Figure 9. Real Windows Terminal capture of a task detail record.](../docs/screenshots/cli_task_details.png)
+
+*Figure 9. Real Windows Terminal capture of a task detail record.*
+
+![Figure 10. Real Windows Terminal capture of the productivity analysis.](../docs/screenshots/cli_analytics.png)
+
+*Figure 10. Real Windows Terminal capture of the productivity analysis.*
+
+![Figure 11. Real Windows Terminal capture of chart generation output.](../docs/screenshots/cli_charts.png)
+
+*Figure 11. Real Windows Terminal capture of chart generation output.*
 
 
 ## 6. Limitations and future work

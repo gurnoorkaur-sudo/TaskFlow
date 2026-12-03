@@ -292,10 +292,7 @@ CHART_FILES = {
     "status": ("01_status_distribution.png", status_chart),
     "weekly": ("02_weekly_completion.png", weekly_chart),
     "category": ("03_category_performance.png", category_chart),
-    "weekday": ("04_weekday_productivity.png", weekday_chart),
     "priority": ("05_priority_completion.png", priority_chart),
-    "effort": ("06_estimate_vs_actual.png", effort_chart),
-    "dashboard": ("07_dashboard.png", dashboard_chart),
 }
 
 
