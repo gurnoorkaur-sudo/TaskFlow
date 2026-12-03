@@ -1,21 +1,38 @@
 """Generate a simple, black-and-white TaskFlow capstone PDF.
 
 Plain text, no colour, no chart images; screenshots are pasted in as evidence.
+Cover page: centred title + subtitle, details in a bottom-left box.
 Output: docs/REPORT.pdf
 """
 
 from __future__ import annotations
 
+import io
 import sys
 from pathlib import Path
 
 sys.path.insert(0, r"C:\Users\HP\OneDrive\Documents\Default Project\TaskFlow")
+
+from reportlab.lib import colors  # noqa: E402
+from reportlab.lib.pagesizes import A4  # noqa: E402
+from reportlab.lib.units import inch  # noqa: E402
+from reportlab.pdfgen.canvas import Canvas  # noqa: E402
+
+from pypdf import PdfReader, PdfWriter  # noqa: E402
 
 from src.config import SCREENSHOTS_DIR  # noqa: E402
 from src.pdf_writer import PdfBuilder  # noqa: E402
 
 ROOT = Path(r"C:\Users\HP\OneDrive\Documents\Default Project\TaskFlow")
 OUT = ROOT / "docs" / "REPORT.pdf"
+
+NAME = "Gurnoor Kaur"
+ROLL_NO = "2601060069"
+COURSE = "BCA (AI & DS)"
+SEMESTER = "1"
+REPO_URL = "https://github.com/gurnoorkaur-sudo/TaskFlow"
+GITHUB_PROFILE_URL = "https://github.com/gurnoorkaur-sudo/gurnoorkaur-sudo"
+DATE = "3rd December 2026"
 
 SCREENSHOTS = [
     ("dashboard_overview.png", "Streamlit Overview tab."),
@@ -27,27 +44,56 @@ SCREENSHOTS = [
     ("cli_charts.png", "CLI chart generation output."),
 ]
 
+COVER_DETAILS = [
+    f"NAME: {NAME}",
+    f"ROLL NO: {ROLL_NO}",
+    f"COURSE: {COURSE}",
+    f"SEMESTER: {SEMESTER}",
+    f"REPOSITORY URL: {REPO_URL}",
+    f"GITHUB PROFILE URL: {GITHUB_PROFILE_URL}",
+    f"DATE: {DATE}",
+]
+
+
+def cover_pdf_bytes() -> bytes:
+    """Simple black-and-white cover page."""
+    buf = io.BytesIO()
+    page_w, page_h = A4
+    c = Canvas(buf, pagesize=A4)
+    c.setFillColor(colors.black)
+
+    # Centred title, then subtitle in a smaller font.
+    c.setFont("Helvetica-Bold", 40)
+    c.drawCentredString(page_w / 2, page_h * 0.74, "TaskFlow")
+    c.setFont("Helvetica", 18)  # smaller than TaskFlow
+    c.drawCentredString(page_w / 2, page_h * 0.74 - 30, "Python Capstone Project")
+
+    # Bottom-left box with details.
+    left = 0.8 * inch
+    bottom = 0.8 * inch
+    box_w = page_w - 2 * left
+    box_h = 0.22 * inch * len(COVER_DETAILS) + 0.24 * inch
+    c.setStrokeColor(colors.black)
+    c.setLineWidth(1)
+    c.rect(left, bottom, box_w, box_h, stroke=1, fill=0)
+    c.setFont("Helvetica", 9.5)
+    line_y = bottom + box_h - 0.18 * inch
+    for line in COVER_DETAILS:
+        c.drawString(left + 0.1 * inch, line_y, line)
+        line_y -= 0.22 * inch
+
+    c.showPage()
+    c.save()
+    buf.seek(0)
+    return buf.getvalue()
+
 
 def main() -> None:
     b = PdfBuilder(
         "TaskFlow",
-        author="BCA Semester 1 Student",
+        author=NAME,
         subject="Python capstone",
         footer="TaskFlow",
-    )
-
-    b.simple_cover(
-        "TASK FLOW",
-        "PYTHON CAPSTONE PROJECT",
-        [
-            "NAME-GURNOOR KAUR",
-            "ROLL NO-2601060069",
-            "COURSE-BCA(AI & DS)",
-            "SEMESTER-1",
-            "REPOSITORY URL-https://github.com/gurnoorkaur-sudo/TaskFlow",
-            "GITHUB PROFILE URL-https://github.com/gurnoorkaur-sudo/gurnoorkaur-sudo",
-            "DATE-3RD DECEMBER 2026",
-        ],
     )
 
     b.heading("Project", 1)
@@ -59,6 +105,10 @@ def main() -> None:
     b.bullets(
         [
             "Name: TaskFlow",
+            f"Student: {NAME}",
+            f"Roll no: {ROLL_NO}",
+            f"Course: {COURSE}",
+            f"Semester: {SEMESTER}",
             "Type: BCA Semester 1 Python capstone",
             "Storage: JSON file, with CSV export",
             "Analysis: Pandas metrics",
@@ -146,7 +196,25 @@ def main() -> None:
         "and documents everything. Built simply, no extra fluff."
     )
 
-    b.save(OUT)
+    rest_path = ROOT / "docs" / ".report_body.pdf"
+    b.save(rest_path)
+
+    writer = PdfWriter()
+    cover_reader = PdfReader(io.BytesIO(cover_pdf_bytes()))
+    for page in cover_reader.pages:
+        writer.add_page(page)
+    rest_reader = PdfReader(str(rest_path))
+    for page in rest_reader.pages:
+        writer.add_page(page)
+
+    with open(OUT, "wb") as fh:
+        writer.write(fh)
+
+    try:
+        rest_path.unlink()
+    except OSError:
+        pass
+
     print("wrote", OUT, OUT.stat().st_size, "bytes")
 
 
