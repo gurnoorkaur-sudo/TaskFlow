@@ -1,4 +1,4 @@
-"""Build the Phase 5 capstone report in Markdown, DOCX and grayscale PDF.
+"""Build the Phase 5 capstone report in Markdown, DOCX and black-and-white PDF.
 
 The same content blocks are rendered three times: GitHub-friendly Markdown
 (with relative image links), a Word document (with embedded PNGs) and a
@@ -997,7 +997,7 @@ def markdown_for(blocks: list[tuple[str, Any]], report, tasks: list[Task]) -> st
 
 def docx_for(blocks: list[tuple[str, Any]], passed: int) -> Path:
     builder = DocxBuilder(
-        "TaskFlow - Integrated Task & Productivity Management System",
+        "TaskFlow: Integrated Task & Productivity Management System",
         author="Gurnoor Kaur",
         subject="Python capstone project report",
     )
@@ -1036,7 +1036,7 @@ def docx_for(blocks: list[tuple[str, Any]], passed: int) -> Path:
 
 def pdf_for(blocks: list[tuple[str, Any]]) -> Path:
     builder = PdfBuilder(
-        "TaskFlow - Integrated Task & Productivity Management System",
+        "TaskFlow: Integrated Task & Productivity Management System",
         author="Gurnoor Kaur",
         subject="Python capstone project report",
     )

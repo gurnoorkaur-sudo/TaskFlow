@@ -1,8 +1,9 @@
 """Minimal-colour PDF renderer for the capstone report.
 
 The report content is rendered from the same block list that produces Markdown
-and DOCX. This writer deliberately uses only black, white and gray so the PDF
-is printer friendly; the evidence images keep their original colours.
+and DOCX. This writer deliberately uses only black and white in the content:
+no coloured text, no coloured backgrounds, no coloured rules. Evidence images
+are converted to grayscale so nothing in the PDF uses colour.
 """
 
 from __future__ import annotations
@@ -35,10 +36,11 @@ from reportlab.platypus import (
     TableStyle,
 )
 
-INK = colors.HexColor("#111111")
-MUTED = colors.HexColor("#555555")
-RULE = colors.HexColor("#B8B8B8")
-WASH = colors.HexColor("#EEEEEE")
+# Content is strictly black on white: no colour, no gray fills in the text.
+INK = colors.black
+MUTED = colors.black
+RULE = colors.black
+WASH = colors.white
 
 TRANSLATIONS = {
     "\u2014": "-",
@@ -75,7 +77,7 @@ def markup(text: object) -> str:
     value = html.escape(plain(text), quote=False)
 
     def code(match: re.Match[str]) -> str:
-        return f'<font color="#333333" backColor="#EEEEEE">{match.group(1)}</font>'
+        return f'<font name="Courier">{match.group(1)}</font>'
 
     def bold(match: re.Match[str]) -> str:
         return f"<b>{match.group(1)}</b>"
@@ -84,7 +86,7 @@ def markup(text: object) -> str:
 
 
 class PdfBuilder:
-    """Build a grayscale A4 PDF from the shared report blocks."""
+    """Build a black-and-white A4 PDF from the shared report blocks."""
 
     def __init__(self, title: str, author: str = "", subject: str = "") -> None:
         self.title = plain(title)
@@ -183,7 +185,7 @@ class PdfBuilder:
                 fontSize=7.8,
                 leading=10,
                 textColor=INK,
-                backColor=WASH,
+                backColor=colors.white,
                 borderPadding=6,
                 leftIndent=2,
                 spaceAfter=8,
@@ -219,12 +221,11 @@ class PdfBuilder:
         }
 
     def title_page(self, title: str, lines: Sequence[object]) -> None:
-        self.story.append(Spacer(1, 1.35 * inch))
+        """Render a simple black-on-white cover page."""
+        self.story.append(Spacer(1, 2.2 * inch))
         self.story.append(Paragraph(markup(title), self.styles["title"]))
         for line in lines:
             self.story.append(Paragraph(markup(line), self.styles["cover"]))
-        self.story.append(Spacer(1, 0.45 * inch))
-        self.story.append(Paragraph("Black, white and gray report layout", self.styles["subtitle"]))
         self.story.append(PageBreak())
 
     def heading(self, text: object, level: int = 1) -> None:
@@ -253,14 +254,12 @@ class PdfBuilder:
         table.setStyle(
             TableStyle(
                 [
-                    ("BACKGROUND", (0, 0), (-1, 0), WASH),
                     ("GRID", (0, 0), (-1, -1), 0.4, RULE),
                     ("VALIGN", (0, 0), (-1, -1), "TOP"),
                     ("LEFTPADDING", (0, 0), (-1, -1), 5),
                     ("RIGHTPADDING", (0, 0), (-1, -1), 5),
                     ("TOPPADDING", (0, 0), (-1, -1), 4),
                     ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
-                    ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#F7F7F7")]),
                 ]
             )
         )
